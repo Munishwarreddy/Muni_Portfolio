@@ -1,0 +1,8 @@
+PLACEHOLDER - Please replace this file with your actual resume PDF.
+
+To add your resume:
+1. Save your resume as "resume.pdf"
+2. Place it in the "public" folder: react-portfolio/public/resume.pdf
+3. The "View Resume" button will automatically link to it
+
+The button is now visible on your portfolio in the About section!
